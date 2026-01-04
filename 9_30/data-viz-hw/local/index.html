@@ -1,0 +1,23 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>本地引入示例：班级演示柱状图</title>
+<script src="../js/echarts.min.js"></script>
+<link href="../css/index.css" rel="stylesheet"></head><body>
+<h1>本地引入示例：班级演示柱状图</h1>
+<div class="info">请把 <code>echarts.min.js</code> 放到 <code>js/</code> 目录后再打开本页。</div>
+<div id="main"></div>
+<script>
+const myChart = echarts.init(document.getElementById('main'));
+const option = {
+  title:{text:'本地引入：柱状图',left:'center'},
+  tooltip:{},
+  legend:{data:['销量'],top:36},
+  xAxis:{type:'category',data:['A类','B类','C类','D类','E类','F类']},
+  yAxis:{type:'value',name:'件'},
+  series:[{name:'销量',type:'bar',data:[12,18,25,8,14,20]}]
+};
+myChart.setOption(option);
+window.addEventListener('resize',()=>myChart.resize());
+</script></body></html>
+
+

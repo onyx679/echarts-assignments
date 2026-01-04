@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN" style="height: 100%">
+<head>
+  <meta charset="utf-8">
+  <title>初三某班部分学科学习成绩（堆叠折线图）</title>
+</head>
+<body style="height: 100%; margin: 0; font-family: 'Microsoft YaHei', sans-serif; background: #f7f7f7;">
+  
+  <h2 style="text-align: center; margin: 20px 0; font-weight: 700;">初三某班部分学科学习成绩（堆叠）</h2>
+  
+  <div id="container" style="width: 90%; max-width: 1000px; height: 500px; margin: 0 auto; background: #fff; border: 1px solid #e8e8e8;"></div>
+
+  <script type="text/javascript" src="https://fastly.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+
+  <script type="text/javascript">
+    var dom = document.getElementById('container');
+    var myChart = echarts.init(dom);
+    
+    var option = {
+      title: {
+        text: '初三某班部分学科学习成绩',
+        left: 'center'
+      },
+      tooltip: {
+        trigger: 'axis'
+      },
+      legend: {
+        data: ['语文', '数学', '道德与法治', '物理'],
+        top: '10%'
+      },
+      grid: {
+        left: '6%',
+        right: '6%',
+        bottom: '10%',
+        containLabel: true
+      },
+      toolbox: {
+        feature: {
+          saveAsImage: {}
+        }
+      },
+      xAxis: {
+        type: 'category',
+        boundaryGap: false,
+        name: '考试时间',
+        data: ['第1次月考', '第2次月考', '第3次月考', '第4次月考']
+      },
+      yAxis: {
+        type: 'value',
+        name: '成绩',
+        axisLabel: { 
+          formatter: '{value}' 
+        }
+      },
+      series: [
+        {
+          name: '语文',
+          type: 'line',
+          stack: '总分',
+          data: [90, 80, 85, 87],
+          label: {
+            show: true,
+            position: 'top'
+          },
+          symbol: 'circle',
+          symbolSize: 8
+        },
+        {
+          name: '数学',
+          type: 'line',
+          stack: '总分',
+          data: [80, 82, 85, 90],
+          label: {
+            show: true,
+            position: 'top'
+          },
+          symbol: 'circle',
+          symbolSize: 8
+        },
+        {
+          name: '道德与法治',
+          type: 'line',
+          stack: '总分',
+          data: [85, 88, 85, 90],
+          label: {
+            show: true,
+            position: 'top'
+          },
+          symbol: 'circle',
+          symbolSize: 8
+        },
+        {
+          name: '物理',
+          type: 'line',
+          stack: '总分',
+          data: [70, 80, 85, 90],
+          label: {
+            show: true,
+            position: 'top'
+          },
+          symbol: 'circle',
+          symbolSize: 8
+        }
+      ]
+    };
+
+    myChart.setOption(option);
+    window.addEventListener('resize', myChart.resize);
+  </script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第3周练习：商品品类占比</title>
+<script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+<link href="../css/index.css" rel="stylesheet"></head><body>
+<h1>第3周练习：商品品类占比</h1>
+<div id="main"></div>
+<script>
+const myChart = echarts.init(document.getElementById('main'));
+const option = {
+  title:{text:'商品品类占比（本周样本）',left:'center'},
+  tooltip:{trigger:'item'},
+  legend:{top:36},
+  series:[{name:'占比',type:'pie',radius:'60%',
+    data:[{value:28,name:'手机'},{value:22,name:'服饰'},{value:18,name:'家居'},{value:16,name:'食品'},{value:16,name:'图书'}]}]
+};
+myChart.setOption(option);
+window.addEventListener('resize',()=>myChart.resize());
+</script></body></html>
+
+

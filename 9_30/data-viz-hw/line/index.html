@@ -1,0 +1,28 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第2周课堂练习：一周浏览量（PC/移动）</title>
+<script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+<link href="../css/index.css" rel="stylesheet"></head><body>
+<h1>第2周课堂练习：一周浏览量（PC/移动）</h1>
+<div id="main"></div>
+<script>
+const myChart = echarts.init(document.getElementById('main'));
+const option = {
+  title:{text:'站点访问趋势（第2周）',left:'center'},
+  tooltip:{trigger:'axis'},
+  legend:{data:['PC端','移动端'],top:36},
+  toolbox:{right:10,feature:{saveAsImage:{},restore:{},dataZoom:{}}},
+  xAxis:{type:'category',boundaryGap:false,data:['Mon','Tue','Wed','Thu','Fri','Sat','Sun']},
+  yAxis:{type:'value',name:'次'},
+  series:[
+    {name:'PC端',type:'line',data:[180,220,210,260,240,300,280],
+     markPoint:{data:[{type:'max',name:'峰值'}]},
+     markLine:{data:[{type:'average',name:'均值'}]}},
+    {name:'移动端',type:'line',data:[260,240,230,300,320,360,340]}
+  ]
+};
+myChart.setOption(option);
+window.addEventListener('resize',()=>myChart.resize());
+</script></body></html>
+
+

@@ -1,0 +1,21 @@
+body {
+    margin: 0;
+    padding: 20px;
+}
+
+#main{
+    width: 400px;
+    height: 300px;
+    border: 1px solid red;
+    float: left;
+}
+
+#bar, #line, #pie, #waterfall, #stackstrip, #scatter, #bubble, #bubble1, #bubble2, #gauge, #manager-gauge, #manager-gauge-2, #manager-gauge-3{
+    width: 400px;
+    height: 300px;
+    border: 1px solid red;
+    float: left;
+}
+
+.line{
+}

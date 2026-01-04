@@ -1,0 +1,3 @@
+body { font-family: "Microsoft YaHei", sans-serif; text-align: center; background: #f7f7f7; margin: 0; }
+h2   { margin: 16px 0 0; font-weight: 700; }
+#main { width: 90%; max-width: 1000px; height: 520px; margin: 24px auto 40px; background: #fff; border: 1px solid #e8e8e8; }

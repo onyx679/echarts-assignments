@@ -1,0 +1,28 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第3周作业：门店一周销量</title>
+<script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+<link href="../css/index.css" rel="stylesheet"></head><body>
+<h1>第3周作业：门店一周销量</h1>
+<div class="info">本页使用 CDN 引入 ECharts；若老师要求本地引入，请打开 <code>local/index.html</code>。</div>
+<div id="main"></div>
+<div class="small">提示：界面要完整可见，截图用于提交。</div>
+<script>
+const myChart = echarts.init(document.getElementById('main'));
+const option = {
+  title:{text:'门店一周销量（件）',left:'center'},
+  tooltip:{},
+  legend:{data:['门店A'],top:36},
+  toolbox:{right:10,feature:{saveAsImage:{},restore:{},dataView:{}}},
+  xAxis:{type:'category',data:['周一','周二','周三','周四','周五','周六','周日']},
+  yAxis:{type:'value',name:'件'},
+  series:[{name:'门店A',type:'bar',data:[12,28,19,34,22,26,18],
+    markPoint:{data:[{type:'max',name:'最大值'},{type:'min',name:'最小值'}]},
+    markLine:{data:[{type:'average',name:'平均值'}]}
+  }]
+};
+myChart.setOption(option);
+window.addEventListener('resize',()=>myChart.resize());
+</script></body></html>
+
+

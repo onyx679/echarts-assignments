@@ -1,0 +1,36 @@
+body {
+    margin: 0;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 400px);
+    grid-template-rows: repeat(2, 400px);
+    gap: 0;
+    justify-content: center;
+    align-content: center;
+}
+
+#main{
+    width: 400px;
+    height: 400px;
+    border: 1px solid red;
+}
+
+#bar{
+    width: 400px;
+    height: 400px;
+    border: 1px solid red;
+}
+
+.line{
+    width: 400px;
+    height: 400px;
+    border: 1px solid red;
+}
+
+#pie{
+    width: 400px;
+    height: 400px;
+    border: 1px solid red;
+    grid-column: 1;
+    grid-row: 2;
+}

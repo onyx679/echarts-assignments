@@ -1,0 +1,21 @@
+body {
+    margin: 0;
+    padding: 20px;
+}
+
+#main{
+    width: 400px;
+    height: 300px;
+    border: 1px solid red;
+    float: left;
+}
+
+#bar, #line, #pie, #waterfall, #stackstrip{
+    width: 400px;
+    height: 300px;
+    border: 1px solid red;
+    float: left;
+}
+
+.line{
+}

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>数据可视化</title>
+    <script src="js/echarts.js"></script>
+    <link href="css/index.css" rel="stylesheet">
+</head>
+
+<body>
+    <div id="main"></div>
+    <div id="bar"></div>
+    <div class="line"></div>
+    <div id="pie"></div>
+    <div id="waterfall"></div>
+    <div id="stackstrip"></div>
+    <div id="scatter"></div>
+    <div id="bubble"></div>
+
+    <!-- 气泡图参数对比实验 -->
+    <div id="bubble1"></div>
+    <div id="bubble2"></div>
+    <div id="radar" style="width: 400px; height: 300px; border: 1px solid red; float: left;"></div>
+    <div id="gauge"></div>
+
+    <!-- 作业：老师PPT风格的销售经理仪表盘（单独展示三位经理） -->
+    <div id="manager-gauge"></div>
+    <div id="manager-gauge-2"></div>
+    <div id="manager-gauge-3"></div>
+
+
+    <!-- 旭日图(追加在最后) -->
+    <div id="sunburst"></div>
+    
+    <!-- 桑基图:2024年巴黎奥运会中国奖牌流转 -->
+    <div id="sankey" style="width: 100%; height: 800px; margin-top: 30px; border: 2px solid #ddd; border-radius: 8px; padding: 10px; box-sizing: border-box;"></div>
+
+    <!-- 作业：咖啡店商品订单图表联动 -->
+    <div id="coffee-linkage-container" style="width: 100%; margin-top: 30px; overflow: hidden; background-color: #fef8ef; padding: 20px 0;">
+        <h2 style="text-align: center; color: #333;">咖啡店各年订单分析（图表联动）</h2>
+        <div id="coffee-pie" style="width: 45%; height: 400px; float: left;"></div>
+        <div id="coffee-bar" style="width: 50%; height: 400px; float: right;"></div>
+    </div>
+
+    <!-- 引用外部JS文件 -->
+    <script src="js/charts.js"></script>
+    <script src="js/bubble_experiments.js"></script>
+    
+    <!-- 引入主题和新作业JS -->
+    <script src="js/theme/vintage.js"></script>
+    <script src="js/coffee_linkage.js"></script>
+</body>
+
+
+</html>
